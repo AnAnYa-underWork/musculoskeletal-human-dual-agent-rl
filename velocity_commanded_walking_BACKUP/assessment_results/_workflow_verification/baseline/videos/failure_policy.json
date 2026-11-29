@@ -1,0 +1,12 @@
+{
+  "video_file": "training_failure.mp4",
+  "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\_workflow_verification\\baseline\\checkpoints\\failure_policy.pt",
+  "policy_stage": "training rollout before the corresponding PPO update",
+  "global_steps": 240,
+  "seed": 42,
+  "termination_reason": "excessive_pitch",
+  "frames_recorded": 61,
+  "source": "actual training environment states",
+  "copied_actual_video": true,
+  "source_video": "training_failure.mp4"
+}

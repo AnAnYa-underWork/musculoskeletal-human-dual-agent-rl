@@ -1,0 +1,4 @@
+experiment,learning_rate,entropy_coefficient,seed,total_steps,episodes,mean_reward,mean_length,mean_velocity_mae,fall_rate,termination_reasons
+Baseline,0.0003,0.01,42,16384,271,153.60302165601527,59.97785977859779,0.6846705420237805,1.0,{'excessive_pitch': 271}
+Experiment A,0.0001,0.01,42,16384,271,153.8102169239213,59.974169741697416,0.6846253482905512,1.0,{'excessive_pitch': 271}
+Experiment B,0.0003,0.001,42,16384,271,153.60635328776723,59.981549815498155,0.684690754790003,1.0,{'excessive_pitch': 271}

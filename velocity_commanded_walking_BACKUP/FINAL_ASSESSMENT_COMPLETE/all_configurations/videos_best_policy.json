@@ -1,0 +1,17 @@
+{
+  "video_file": "best_policy.mp4",
+  "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\best_policy.mp4",
+  "policy_mode": "trained",
+  "checkpoint": "checkpoints\\_diag_learn\\best_model.pt",
+  "command_velocity": "0.5",
+  "frames_recorded": 64,
+  "steps_completed": 63,
+  "duration_s": 0.63,
+  "mean_actual_vx": -0.192,
+  "vel_mae": 0.692,
+  "distance_x_m": -0.1316,
+  "total_reward": 150.25,
+  "terminated_early": true,
+  "termination_reason": "excessive_pitch",
+  "checkpoint_stage": "best"
+}

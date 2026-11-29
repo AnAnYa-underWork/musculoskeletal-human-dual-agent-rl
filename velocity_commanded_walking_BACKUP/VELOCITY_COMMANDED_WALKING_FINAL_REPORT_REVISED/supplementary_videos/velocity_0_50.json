@@ -1,0 +1,16 @@
+{
+  "video_file": "velocity_0_50.mp4",
+  "video_path": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\videos\\velocity_0_50.mp4",
+  "policy_mode": "trained",
+  "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_stable_walking_model.pt",
+  "command_velocity": "0.5",
+  "frames_recorded": 64,
+  "steps_completed": 63,
+  "duration_s": 0.63,
+  "mean_actual_vx": -0.2006,
+  "vel_mae": 0.7006,
+  "distance_x_m": -0.1373,
+  "total_reward": 183.62,
+  "terminated_early": true,
+  "termination_reason": "excessive_pitch"
+}

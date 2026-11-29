@@ -1,0 +1,6 @@
+{
+  "source_video": "initial_policy.mp4",
+  "source_checkpoint_stage": "initial",
+  "failure_reason": "excessive_pitch",
+  "copied_actual_video": true
+}

@@ -1,0 +1,134 @@
+{
+  "experiment_name": "final_stability_attempt",
+  "seed": 42,
+  "device": "cpu",
+  "status": "stopped_early_no_stability_gain",
+  "target_timesteps": 32768,
+  "global_steps_completed": 29696,
+  "latest_checkpoint_global_steps": 24576,
+  "episodes_completed": 496,
+  "wall_time_sec": 104.7,
+  "mean_fps": 283.6,
+  "final_mean_reward": 284.39268454551694,
+  "final_mean_ep_len": 60.34,
+  "final_mean_vel_mae": 0.31207285124910633,
+  "termination_counts": {
+    "excessive_pitch": 496
+  },
+  "stopped_reason": "At 20,480+ logged steps episode duration remained approximately 60 steps with repeated excessive_pitch; the single run was interrupted before its 32,768-step cap.",
+  "checkpoints": {
+    "initial": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\initial_model.pt",
+    "best_evaluation": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_stable_walking_model.pt",
+    "final_last_saved": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\final_model.pt",
+    "latest_periodic": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\latest_model.pt"
+  },
+  "selected_checkpoint_evaluation": {
+    "candidate": "step_8192.pt",
+    "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_8192.pt",
+    "episodes": 10,
+    "fall_rate": 1.0,
+    "mean_episode_duration_s": 0.614,
+    "mean_velocity_mae": 0.6937386747765183,
+    "mean_velocity_rmse": 0.7832302237096325,
+    "walking_success_rate": 0.0,
+    "termination_reasons": {
+      "excessive_pitch": 10
+    }
+  },
+  "checkpoint_selection": {
+    "selection_rule": "lowest fall rate, then longest mean episode duration, then lowest mean velocity MAE",
+    "selected": {
+      "candidate": "step_8192.pt",
+      "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_8192.pt",
+      "episodes": 10,
+      "fall_rate": 1.0,
+      "mean_episode_duration_s": 0.614,
+      "mean_velocity_mae": 0.6937386747765183,
+      "mean_velocity_rmse": 0.7832302237096325,
+      "walking_success_rate": 0.0,
+      "termination_reasons": {
+        "excessive_pitch": 10
+      }
+    },
+    "candidates": [
+      {
+        "candidate": "best_model.pt",
+        "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_model.pt",
+        "episodes": 10,
+        "fall_rate": 1.0,
+        "mean_episode_duration_s": 0.6079999999999999,
+        "mean_velocity_mae": 0.6932159993337288,
+        "mean_velocity_rmse": 0.7797271586618725,
+        "walking_success_rate": 0.0,
+        "termination_reasons": {
+          "excessive_pitch": 10
+        }
+      },
+      {
+        "candidate": "step_16384.pt",
+        "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_16384.pt",
+        "episodes": 10,
+        "fall_rate": 1.0,
+        "mean_episode_duration_s": 0.606,
+        "mean_velocity_mae": 0.6929103302104374,
+        "mean_velocity_rmse": 0.777483365481649,
+        "walking_success_rate": 0.0,
+        "termination_reasons": {
+          "excessive_pitch": 10
+        }
+      },
+      {
+        "candidate": "step_24576.pt",
+        "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_24576.pt",
+        "episodes": 10,
+        "fall_rate": 1.0,
+        "mean_episode_duration_s": 0.6089999999999999,
+        "mean_velocity_mae": 0.6943985794180434,
+        "mean_velocity_rmse": 0.7821080239037765,
+        "walking_success_rate": 0.0,
+        "termination_reasons": {
+          "excessive_pitch": 10
+        }
+      },
+      {
+        "candidate": "step_8192.pt",
+        "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_8192.pt",
+        "episodes": 10,
+        "fall_rate": 1.0,
+        "mean_episode_duration_s": 0.614,
+        "mean_velocity_mae": 0.6937386747765183,
+        "mean_velocity_rmse": 0.7832302237096325,
+        "walking_success_rate": 0.0,
+        "termination_reasons": {
+          "excessive_pitch": 10
+        }
+      }
+    ],
+    "best_checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_stable_walking_model.pt",
+    "best_checkpoint_metadata": {
+      "experiment_name": "final_stability_attempt",
+      "global_steps": 8192,
+      "obs_dim": 679,
+      "act_dim": 578,
+      "best_reward": 282.4023851007223,
+      "curriculum_stage_idx": 0,
+      "wall_time_sec": 55.27273779999814
+    },
+    "final_checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\final_model.pt",
+    "final_checkpoint_metadata": {
+      "experiment_name": "final_stability_attempt",
+      "global_steps": 24576,
+      "obs_dim": 679,
+      "act_dim": 578,
+      "best_reward": 283.8373800611496,
+      "curriculum_stage_idx": 0,
+      "wall_time_sec": 92.66984740000044
+    }
+  },
+  "evaluation_overall": {
+    "fall_rate": 1.0,
+    "mean_duration_s": 0.614,
+    "mean_velocity_mae": 0.6937386747765183,
+    "walking_success_rate": 0.0
+  }
+}

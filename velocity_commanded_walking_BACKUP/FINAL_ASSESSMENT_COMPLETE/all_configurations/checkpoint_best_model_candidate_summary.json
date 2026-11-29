@@ -1,0 +1,13 @@
+{
+  "candidate": "best_model.pt",
+  "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_model.pt",
+  "episodes": 10,
+  "fall_rate": 1.0,
+  "mean_episode_duration_s": 0.6079999999999999,
+  "mean_velocity_mae": 0.6932159993337288,
+  "mean_velocity_rmse": 0.7797271586618725,
+  "walking_success_rate": 0.0,
+  "termination_reasons": {
+    "excessive_pitch": 10
+  }
+}

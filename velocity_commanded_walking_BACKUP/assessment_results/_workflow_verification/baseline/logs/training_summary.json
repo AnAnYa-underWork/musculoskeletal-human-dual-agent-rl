@@ -1,0 +1,24 @@
+{
+  "experiment_name": "baseline",
+  "seed": 42,
+  "device": "cpu",
+  "total_timesteps_target": 4096,
+  "global_steps_completed": 4096,
+  "episodes_completed": 66,
+  "wall_time_sec": 47.59,
+  "mean_fps": 86.1,
+  "best_mean_reward": 155.74921318949487,
+  "final_mean_reward": 153.32468910217284,
+  "final_mean_ep_len": 60.12,
+  "final_mean_vel_mae": 0.6961982548404713,
+  "termination_counts": {
+    "excessive_pitch": 66
+  },
+  "curriculum_transitions": [],
+  "checkpoints": {
+    "best": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\best_model.pt",
+    "final": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\final_model.pt",
+    "latest": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\latest_model.pt"
+  },
+  "log_dir": "assessment_results\\_workflow_verification\\baseline\\logs"
+}

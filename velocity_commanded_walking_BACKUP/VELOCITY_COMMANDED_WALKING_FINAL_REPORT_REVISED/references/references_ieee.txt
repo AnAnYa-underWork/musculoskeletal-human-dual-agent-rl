@@ -1,0 +1,16 @@
+[1] J. Schulman, F. Wolski, P. Dhariwal, A. Radford, and O. Klimov, “Proximal Policy Optimization Algorithms,” arXiv:1707.06347, 2017. https://arxiv.org/abs/1707.06347
+[2] J. Schulman, P. Moritz, S. Levine, M. Jordan, and P. Abbeel, “High-Dimensional Continuous Control Using Generalized Advantage Estimation,” arXiv:1506.02438, 2015. https://arxiv.org/abs/1506.02438
+[3] J. Schulman, S. Levine, P. Abbeel, M. Jordan, and P. Moritz, “Trust Region Policy Optimization,” in Proc. ICML, 2015. https://arxiv.org/abs/1502.05477
+[4] E. Todorov, T. Erez, and Y. Tassa, “MuJoCo: A physics engine for model-based control,” in Proc. IEEE/RSJ IROS, 2012, pp. 5026–5033, doi: 10.1109/IROS.2012.6386109. https://doi.org/10.1109/IROS.2012.6386109
+[5] G. Brockman et al., “OpenAI Gym,” arXiv:1606.01540, 2016. https://arxiv.org/abs/1606.01540
+[6] S. Song, Ł. Kidziński, X. B. Peng, C. Ong, J. Hicks, S. Levine, C. G. Atkeson, and S. L. Delp, “Deep reinforcement learning for modeling human locomotion control in neuromechanical simulation,” J. NeuroEngineering Rehabil., vol. 18, art. 126, 2021, doi: 10.1186/s12984-021-00919-y. https://doi.org/10.1186/s12984-021-00919-y
+[7] J. Weng, E. Hashemi, and A. Arami, “Natural Walking With Musculoskeletal Models Using Deep Reinforcement Learning,” IEEE Robot. Autom. Lett., vol. 6, no. 2, pp. 4156–4162, 2021, doi: 10.1109/LRA.2021.3067617. https://doi.org/10.1109/LRA.2021.3067617
+[8] Ł. Kidziński et al., “Learning to Run challenge: Synthesizing physiologically accurate motion using deep reinforcement learning,” arXiv:1804.00198, 2018. https://arxiv.org/abs/1804.00198
+[9] B. Su and E. M. Gutierrez-Farewik, “Simulating human walking: a model-based reinforcement learning approach with musculoskeletal modeling,” Front. Neurorobot., vol. 17, art. 1244417, 2023, doi: 10.3389/fnbot.2023.1244417. https://doi.org/10.3389/fnbot.2023.1244417
+[10] P. Schumacher et al., “Natural and Robust Walking using Reinforcement Learning without Demonstrations in High-Dimensional Musculoskeletal Models,” arXiv:2309.02976, 2023. https://arxiv.org/abs/2309.02976
+[11] P. Schumacher et al., “Emergence of natural and robust bipedal walking by learning from biologically plausible objectives,” iScience, 2025, doi: 10.1016/j.isci.2025.112203. https://doi.org/10.1016/j.isci.2025.112203
+[12] X. B. Peng, P. Abbeel, S. Levine, and M. van de Panne, “DeepMimic: Example-Guided Deep Reinforcement Learning of Physics-Based Character Skills,” ACM Trans. Graph., vol. 37, no. 4, art. 143, 2018, doi: 10.1145/3197517.3201311. https://doi.org/10.1145/3197517.3201311
+[13] J. Hwangbo et al., “Learning agile and dynamic motor skills for legged robots,” Sci. Robot., vol. 4, no. 26, eaau5872, 2019, doi: 10.1126/scirobotics.aau5872. https://doi.org/10.1126/scirobotics.aau5872
+[14] N. Rudin, D. Hoeller, P. Reist, and M. Hutter, “Learning to Walk in Minutes Using Massively Parallel Deep Reinforcement Learning,” arXiv:2109.11978, 2021. https://arxiv.org/abs/2109.11978
+[15] T. Haarnoja et al., “Soft Actor-Critic: Off-Policy Maximum Entropy Deep Reinforcement Learning with a Stochastic Actor,” in Proc. ICML, PMLR, vol. 80, 2018, pp. 1861–1870. https://proceedings.mlr.press/v80/haarnoja18b.html
+[16] T. Haarnoja et al., “Learning to Walk via Deep Reinforcement Learning,” arXiv:1812.11103, 2018. https://arxiv.org/abs/1812.11103

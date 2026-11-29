@@ -1,0 +1,101 @@
+[
+  {
+    "file": "best_policy.mp4",
+    "bytes": 138912,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "failure_policy.mp4",
+    "bytes": 132022,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "final_policy.mp4",
+    "bytes": 137970,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "initial_policy.mp4",
+    "bytes": 139700,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "intermediate_policy.mp4",
+    "bytes": 135977,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "training_failure.mp4",
+    "bytes": 132022,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "velocity_0_20.mp4",
+    "bytes": 138912,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "velocity_0_30.mp4",
+    "bytes": 138397,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "velocity_0_50.mp4",
+    "bytes": 138588,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "velocity_0_70.mp4",
+    "bytes": 137817,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  },
+  {
+    "file": "velocity_0_80.mp4",
+    "bytes": 138328,
+    "first_frame_shape": [
+      480,
+      640,
+      3
+    ]
+  }
+]

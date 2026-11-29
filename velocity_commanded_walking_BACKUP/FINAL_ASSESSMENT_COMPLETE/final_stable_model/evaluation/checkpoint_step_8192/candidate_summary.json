@@ -1,0 +1,13 @@
+{
+  "candidate": "step_8192.pt",
+  "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_8192.pt",
+  "episodes": 10,
+  "fall_rate": 1.0,
+  "mean_episode_duration_s": 0.614,
+  "mean_velocity_mae": 0.6937386747765183,
+  "mean_velocity_rmse": 0.7832302237096325,
+  "walking_success_rate": 0.0,
+  "termination_reasons": {
+    "excessive_pitch": 10
+  }
+}

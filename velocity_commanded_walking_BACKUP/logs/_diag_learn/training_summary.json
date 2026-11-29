@@ -1,0 +1,24 @@
+{
+  "experiment_name": "_diag_learn",
+  "seed": 42,
+  "device": "cpu",
+  "total_timesteps_target": 16384,
+  "global_steps_completed": 16384,
+  "episodes_completed": 271,
+  "wall_time_sec": 52.47,
+  "mean_fps": 312.3,
+  "best_mean_reward": 157.65516096830368,
+  "final_mean_reward": 155.42988599061965,
+  "final_mean_ep_len": 59.72,
+  "final_mean_vel_mae": 0.6707770923822551,
+  "termination_counts": {
+    "excessive_pitch": 271
+  },
+  "curriculum_transitions": [],
+  "checkpoints": {
+    "best": "checkpoints\\_diag_learn\\best_model.pt",
+    "final": "checkpoints\\_diag_learn\\final_model.pt",
+    "latest": "checkpoints\\_diag_learn\\latest_model.pt"
+  },
+  "log_dir": "logs\\_diag_learn"
+}

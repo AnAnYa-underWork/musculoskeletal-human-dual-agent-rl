@@ -1,0 +1,18 @@
+{
+  "xml": "D:\\velocity_commanded_walking_BACKUP\\assets\\musculoskeletal_model\\MS-Human-700-Walking.xml",
+  "nq": 36,
+  "nv": 36,
+  "nu": 578,
+  "nbody": 81,
+  "obs_dim": 679,
+  "action_dim": 578,
+  "step_reward": 5.883037179885946,
+  "terminated": false,
+  "termination_reason": "healthy",
+  "render_shape": [
+    480,
+    640,
+    3
+  ],
+  "loaded_checkpoint": "checkpoints/_diag_learn/best_model.pt"
+}

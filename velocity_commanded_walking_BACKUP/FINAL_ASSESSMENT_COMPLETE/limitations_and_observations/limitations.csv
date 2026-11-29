@@ -1,0 +1,4 @@
+limitation
+Independent evaluation is deterministic and limited to five commands and five trials per model.
+Training seeds are single-seed runs; statistical generalisation is not established.
+The final model selection uses the available saved checkpoint; all tested final-model episodes fell.

@@ -1,0 +1,17 @@
+{
+  "video_file": "best_policy.mp4",
+  "video_path": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\videos\\best_policy.mp4",
+  "policy_mode": "trained",
+  "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_stable_walking_model.pt",
+  "command_velocity": "0.2",
+  "frames_recorded": 64,
+  "steps_completed": 63,
+  "duration_s": 0.63,
+  "mean_actual_vx": -0.2006,
+  "vel_mae": 0.4006,
+  "distance_x_m": -0.1373,
+  "total_reward": 252.37,
+  "terminated_early": true,
+  "termination_reason": "excessive_pitch",
+  "checkpoint_stage": "best_selected_by_evaluation"
+}

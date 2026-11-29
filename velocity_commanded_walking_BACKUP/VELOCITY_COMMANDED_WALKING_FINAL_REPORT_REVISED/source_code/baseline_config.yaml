@@ -1,0 +1,121 @@
+experiment_name: baseline
+seed: 42
+device: auto
+environment:
+  model_dir: assets/musculoskeletal_model
+  xml_file: MS-Human-700-Walking.xml
+  frame_skip: 5
+  max_episode_steps: 500
+  action_smoothing: 0.25
+  init_ctrl_bias: 0.08
+  init_noise_std: 0.015
+  render_width: 640
+  render_height: 480
+  camera_name: record_camera
+  capture_training_failure: true
+observation:
+  include_muscle_states: true
+  include_prev_action: false
+  normalize_obs: true
+  clip_obs: 10.0
+command:
+  min_velocity: 0.2
+  max_velocity: 0.8
+  mode: random
+  fixed_velocity: 0.5
+  discrete_velocities:
+  - 0.2
+  - 0.3
+  - 0.5
+  - 0.7
+  - 0.8
+  allow_mid_episode_change: false
+  change_interval_steps: 200
+reward:
+  w_velocity: 2.5
+  w_posture: 1.5
+  w_gait: 1.0
+  w_stability: 1.0
+  w_effort: 0.15
+  w_fall: 10.0
+  sigma_velocity: 0.25
+  target_pelvis_height: 0.92
+  alive_bonus: 0.6
+termination:
+  min_pelvis_height: 0.55
+  max_pelvis_height: 1.35
+  max_pitch_rad: 0.65
+  max_roll_rad: 0.55
+  max_yaw_rad: 1.0
+  min_torso_up_z: 0.4
+  terminate_on_non_foot_contact: true
+ppo:
+  hidden_sizes:
+  - 256
+  - 256
+  activation: tanh
+  learning_rate: 0.0003
+  lr_schedule: linear
+  gamma: 0.99
+  gae_lambda: 0.95
+  clip_range: 0.2
+  ent_coef: 0.01
+  vf_coef: 0.5
+  max_grad_norm: 0.5
+  n_steps: 256
+  batch_size: 256
+  n_epochs: 10
+  init_log_std: -0.5
+  target_kl: 0.02
+  normalize_advantage: true
+training:
+  num_envs: 4
+  vec_env_type: dummy
+  total_timesteps: 16384
+  save_freq_steps: 4096
+  log_interval: 1
+  use_curriculum: true
+curriculum:
+  enabled: false
+  stages:
+  - name: stage1_upright_balance
+    min_velocity: 0.0
+    max_velocity: 0.05
+    allow_mid_episode_change: false
+    min_steps: 25000
+    max_steps: 50000
+    success_ep_len: 350.0
+    success_vel_mae: 0.25
+  - name: stage2_slow_walk
+    min_velocity: 0.15
+    max_velocity: 0.35
+    allow_mid_episode_change: false
+    min_steps: 35000
+    max_steps: 60000
+    success_ep_len: 380.0
+    success_vel_mae: 0.22
+  - name: stage3_velocity_range
+    min_velocity: 0.2
+    max_velocity: 0.8
+    allow_mid_episode_change: false
+    min_steps: 40000
+    max_steps: 70000
+    success_ep_len: 400.0
+    success_vel_mae: 0.2
+  - name: stage4_command_transitions
+    min_velocity: 0.2
+    max_velocity: 0.8
+    allow_mid_episode_change: true
+    min_steps: 40000
+    max_steps: 200000
+    success_ep_len: 420.0
+    success_vel_mae: 0.18
+evaluation:
+  test_velocities:
+  - 0.2
+  - 0.3
+  - 0.5
+  - 0.7
+  - 0.8
+  trials_per_velocity: 5
+  eval_episode_steps: 500

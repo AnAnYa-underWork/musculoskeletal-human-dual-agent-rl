@@ -1,0 +1,17 @@
+{
+  "video_file": "intermediate_policy.mp4",
+  "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\intermediate_policy.mp4",
+  "policy_mode": "trained",
+  "checkpoint": "assessment_results\\experiment_b\\checkpoints\\step_8192.pt",
+  "command_velocity": "0.5",
+  "frames_recorded": 64,
+  "steps_completed": 63,
+  "duration_s": 0.63,
+  "mean_actual_vx": -0.1933,
+  "vel_mae": 0.6933,
+  "distance_x_m": -0.1326,
+  "total_reward": 151.1,
+  "terminated_early": true,
+  "termination_reason": "excessive_pitch",
+  "checkpoint_stage": "intermediate"
+}

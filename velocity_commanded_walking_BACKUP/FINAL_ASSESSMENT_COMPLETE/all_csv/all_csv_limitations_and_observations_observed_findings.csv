@@ -1,0 +1,5 @@
+finding,evidence
+All baseline/A/B training episodes terminated by excessive_pitch.,Copied per-episode training CSVs.
+All 100 common evaluation episodes ended from excessive_pitch.,25 deterministic episodes per model; five commands and five trials each.
+No successful stable walking was demonstrated in this evidence set.,Independent evaluation walking_success and termination fields.
+The final Phase 2 run stopped before its configured step budget; last saved checkpoint is preserved.,Copied training logs/checkpoints.

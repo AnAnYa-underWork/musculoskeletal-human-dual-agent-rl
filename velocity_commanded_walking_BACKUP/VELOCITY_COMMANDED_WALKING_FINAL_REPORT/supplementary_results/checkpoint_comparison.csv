@@ -1,0 +1,5 @@
+candidate,checkpoint,episodes,fall_rate,mean_episode_duration_s,mean_velocity_mae,mean_velocity_rmse,walking_success_rate,termination_reasons
+best_model.pt,D:\velocity_commanded_walking_BACKUP\FINAL_STABLE_WALKING\checkpoints\best_model.pt,10,1.0,0.6079999999999999,0.6932159993337288,0.7797271586618725,0.0,{'excessive_pitch': 10}
+step_16384.pt,D:\velocity_commanded_walking_BACKUP\FINAL_STABLE_WALKING\checkpoints\step_16384.pt,10,1.0,0.606,0.6929103302104374,0.777483365481649,0.0,{'excessive_pitch': 10}
+step_24576.pt,D:\velocity_commanded_walking_BACKUP\FINAL_STABLE_WALKING\checkpoints\step_24576.pt,10,1.0,0.6089999999999999,0.6943985794180434,0.7821080239037765,0.0,{'excessive_pitch': 10}
+step_8192.pt,D:\velocity_commanded_walking_BACKUP\FINAL_STABLE_WALKING\checkpoints\step_8192.pt,10,1.0,0.614,0.6937386747765183,0.7832302237096325,0.0,{'excessive_pitch': 10}

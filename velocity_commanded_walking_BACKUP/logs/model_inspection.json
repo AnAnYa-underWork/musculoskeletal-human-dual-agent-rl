@@ -1,0 +1,4697 @@
+{
+  "MS-Human-700-WeldedFeet.xml": {
+    "nq": 36,
+    "nv": 36,
+    "nu": 100,
+    "na": 100,
+    "nbody": 81,
+    "njnt": 36,
+    "ngeom": 349,
+    "nsensor": 0,
+    "neq": 28,
+    "ntendon": 100,
+    "timestep": 0.002,
+    "fps_single_thread": 9967.6,
+    "bodies": [
+      "world",
+      "pelvis",
+      "femur_r",
+      "tibia_r",
+      "talus_r",
+      "calcn_r",
+      "toes_r",
+      "patella_r",
+      "femur_l",
+      "tibia_l",
+      "talus_l",
+      "calcn_l",
+      "toes_l",
+      "patella_l",
+      "sacrum",
+      "Abdomen",
+      "lumbar5",
+      "lumbar4",
+      "lumbar3",
+      "lumbar2",
+      "lumbar1",
+      "thoracic12",
+      "thoracic11",
+      "thoracic10",
+      "thoracic9",
+      "thoracic8",
+      "thoracic7",
+      "thoracic6",
+      "thoracic5",
+      "thoracic4",
+      "thoracic3",
+      "thoracic2",
+      "thoracic1",
+      "head_neck",
+      "sternum",
+      "clavicle_r",
+      "clavphant_r",
+      "scapula_r",
+      "scapphant_r",
+      "humphant_r",
+      "humphant1_r",
+      "humerus_r",
+      "ulna_r",
+      "radius_r",
+      "proximal_row_r",
+      "hand_r",
+      "clavicle_l",
+      "clavphant_l",
+      "scapula_l",
+      "scapphant_l",
+      "humphant_l",
+      "humphant1_l",
+      "humerus_l",
+      "ulna_l",
+      "radius_l",
+      "proximal_row_l",
+      "hand_l",
+      "rib1_R",
+      "rib1_L",
+      "rib2_R",
+      "rib2_L",
+      "rib3_R",
+      "rib3_L",
+      "rib4_R",
+      "rib4_L",
+      "rib5_R",
+      "rib5_L",
+      "rib6_R",
+      "rib6_L",
+      "rib7_R",
+      "rib7_L",
+      "rib8_R",
+      "rib8_L",
+      "rib9_R",
+      "rib9_L",
+      "rib10_R",
+      "rib10_L",
+      "rib11_R",
+      "rib11_L",
+      "rib12_R",
+      "rib12_L"
+    ],
+    "cameras": [
+      "record_camera"
+    ],
+    "sensors": [],
+    "equality_constraints": [
+      "weld_calcn_r",
+      "weld_calcn_l",
+      "lock_pelvis_rot",
+      "lock_pelvis_list",
+      "lock_pelvis_tilt",
+      "lock_pelvis_tz",
+      "lock_hip_add_r",
+      "lock_hip_add_l",
+      "lock_hip_rot_r",
+      "lock_hip_rot_l",
+      "lock_subtalar_r",
+      "lock_subtalar_l",
+      "knee_angle_r_translation3_constraint",
+      "knee_angle_r_translation2_constraint",
+      "knee_angle_r_translation1_constraint",
+      "knee_angle_r_rotation2_constraint",
+      "knee_angle_r_rotation3_constraint",
+      "knee_angle_r_beta_translation2_constraint",
+      "knee_angle_r_beta_translation1_constraint",
+      "knee_angle_r_beta_rotation1_constraint",
+      "knee_angle_l_translation3_constraint",
+      "knee_angle_l_translation2_constraint",
+      "knee_angle_l_translation1_constraint",
+      "knee_angle_l_rotation2_constraint",
+      "knee_angle_l_rotation3_constraint",
+      "knee_angle_l_beta_translation2_constraint",
+      "knee_angle_l_beta_translation1_constraint",
+      "knee_angle_l_beta_rotation1_constraint"
+    ],
+    "contact_geoms": [
+      {
+        "geom": "floor",
+        "body": "world",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "r_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "l_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_r",
+        "body": "femur_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_r",
+        "body": "tibia_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_l",
+        "body": "femur_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_l",
+        "body": "tibia_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "sacrum",
+        "body": "sacrum",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "skull",
+        "body": "head_neck",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "pelvis_tz",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -3.0,
+          3.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0
+      },
+      {
+        "name": "pelvis_ty",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -1.0,
+          2.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1
+      },
+      {
+        "name": "pelvis_tx",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -5.0,
+          5.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2
+      },
+      {
+        "name": "pelvis_tilt",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 3,
+        "dofadr": 3
+      },
+      {
+        "name": "pelvis_list",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 4,
+        "dofadr": 4
+      },
+      {
+        "name": "pelvis_rotation",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 5,
+        "dofadr": 5
+      },
+      {
+        "name": "hip_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 6,
+        "dofadr": 6
+      },
+      {
+        "name": "hip_adduction_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 7,
+        "dofadr": 7
+      },
+      {
+        "name": "hip_rotation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 8,
+        "dofadr": 8
+      },
+      {
+        "name": "knee_angle_r_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00187973,
+          0.00365968
+        ],
+        "qposadr": 9,
+        "dofadr": 9
+      },
+      {
+        "name": "knee_angle_r_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          7.69254e-11,
+          0.006792
+        ],
+        "qposadr": 10,
+        "dofadr": 10
+      },
+      {
+        "name": "knee_angle_r_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 11,
+        "dofadr": 11
+      },
+      {
+        "name": "knee_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 12,
+        "dofadr": 12
+      },
+      {
+        "name": "knee_angle_r_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 13,
+        "dofadr": 13
+      },
+      {
+        "name": "knee_angle_r_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          1.08939e-08,
+          0.262788
+        ],
+        "qposadr": 14,
+        "dofadr": 14
+      },
+      {
+        "name": "ankle_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 15,
+        "dofadr": 15
+      },
+      {
+        "name": "subtalar_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 16,
+        "dofadr": 16
+      },
+      {
+        "name": "mtp_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 17,
+        "dofadr": 17
+      },
+      {
+        "name": "knee_angle_r_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 18,
+        "dofadr": 18
+      },
+      {
+        "name": "knee_angle_r_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 19,
+        "dofadr": 19
+      },
+      {
+        "name": "knee_angle_r_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 20,
+        "dofadr": 20
+      },
+      {
+        "name": "hip_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 21,
+        "dofadr": 21
+      },
+      {
+        "name": "hip_adduction_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 22,
+        "dofadr": 22
+      },
+      {
+        "name": "hip_rotation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 23,
+        "dofadr": 23
+      },
+      {
+        "name": "knee_angle_l_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00365968,
+          0.00187973
+        ],
+        "qposadr": 24,
+        "dofadr": 24
+      },
+      {
+        "name": "knee_angle_l_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.006792,
+          -7.69254e-11
+        ],
+        "qposadr": 25,
+        "dofadr": 25
+      },
+      {
+        "name": "knee_angle_l_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 26,
+        "dofadr": 26
+      },
+      {
+        "name": "knee_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 27,
+        "dofadr": 27
+      },
+      {
+        "name": "knee_angle_l_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 28,
+        "dofadr": 28
+      },
+      {
+        "name": "knee_angle_l_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.262788,
+          -1.08939e-08
+        ],
+        "qposadr": 29,
+        "dofadr": 29
+      },
+      {
+        "name": "ankle_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 30,
+        "dofadr": 30
+      },
+      {
+        "name": "subtalar_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 31,
+        "dofadr": 31
+      },
+      {
+        "name": "mtp_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 32,
+        "dofadr": 32
+      },
+      {
+        "name": "knee_angle_l_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 33,
+        "dofadr": 33
+      },
+      {
+        "name": "knee_angle_l_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 34,
+        "dofadr": 34
+      },
+      {
+        "name": "knee_angle_l_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 35,
+        "dofadr": 35
+      }
+    ],
+    "actuator_count": 100,
+    "actuators_sample_first5": [
+      {
+        "name": "addbrev_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addlong_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagDist_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagIsch_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagMid_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "actuators_sample_last5": [
+      {
+        "name": "Ps_L3_L4_IVD_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L4_TP_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L4_L5_IVD_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L5_TP_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L5_VB_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "ctrlrange_unique": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "MS-Human-700-Phase2.xml": {
+    "nq": 36,
+    "nv": 36,
+    "nu": 578,
+    "na": 578,
+    "nbody": 81,
+    "njnt": 36,
+    "ngeom": 349,
+    "nsensor": 0,
+    "neq": 28,
+    "ntendon": 606,
+    "timestep": 0.002,
+    "fps_single_thread": 4302.1,
+    "bodies": [
+      "world",
+      "pelvis",
+      "femur_r",
+      "tibia_r",
+      "talus_r",
+      "calcn_r",
+      "toes_r",
+      "patella_r",
+      "femur_l",
+      "tibia_l",
+      "talus_l",
+      "calcn_l",
+      "toes_l",
+      "patella_l",
+      "sacrum",
+      "Abdomen",
+      "lumbar5",
+      "lumbar4",
+      "lumbar3",
+      "lumbar2",
+      "lumbar1",
+      "thoracic12",
+      "thoracic11",
+      "thoracic10",
+      "thoracic9",
+      "thoracic8",
+      "thoracic7",
+      "thoracic6",
+      "thoracic5",
+      "thoracic4",
+      "thoracic3",
+      "thoracic2",
+      "thoracic1",
+      "head_neck",
+      "sternum",
+      "clavicle_r",
+      "clavphant_r",
+      "scapula_r",
+      "scapphant_r",
+      "humphant_r",
+      "humphant1_r",
+      "humerus_r",
+      "ulna_r",
+      "radius_r",
+      "proximal_row_r",
+      "hand_r",
+      "clavicle_l",
+      "clavphant_l",
+      "scapula_l",
+      "scapphant_l",
+      "humphant_l",
+      "humphant1_l",
+      "humerus_l",
+      "ulna_l",
+      "radius_l",
+      "proximal_row_l",
+      "hand_l",
+      "rib1_R",
+      "rib1_L",
+      "rib2_R",
+      "rib2_L",
+      "rib3_R",
+      "rib3_L",
+      "rib4_R",
+      "rib4_L",
+      "rib5_R",
+      "rib5_L",
+      "rib6_R",
+      "rib6_L",
+      "rib7_R",
+      "rib7_L",
+      "rib8_R",
+      "rib8_L",
+      "rib9_R",
+      "rib9_L",
+      "rib10_R",
+      "rib10_L",
+      "rib11_R",
+      "rib11_L",
+      "rib12_R",
+      "rib12_L"
+    ],
+    "cameras": [
+      "record_camera"
+    ],
+    "sensors": [],
+    "equality_constraints": [
+      "weld_calcn_r",
+      "weld_calcn_l",
+      "lock_pelvis_rot",
+      "lock_pelvis_list",
+      "lock_pelvis_tilt",
+      "lock_pelvis_tz",
+      "lock_hip_add_r",
+      "lock_hip_add_l",
+      "lock_hip_rot_r",
+      "lock_hip_rot_l",
+      "lock_subtalar_r",
+      "lock_subtalar_l",
+      "knee_angle_r_translation3_constraint",
+      "knee_angle_r_translation2_constraint",
+      "knee_angle_r_translation1_constraint",
+      "knee_angle_r_rotation2_constraint",
+      "knee_angle_r_rotation3_constraint",
+      "knee_angle_r_beta_translation2_constraint",
+      "knee_angle_r_beta_translation1_constraint",
+      "knee_angle_r_beta_rotation1_constraint",
+      "knee_angle_l_translation3_constraint",
+      "knee_angle_l_translation2_constraint",
+      "knee_angle_l_translation1_constraint",
+      "knee_angle_l_rotation2_constraint",
+      "knee_angle_l_rotation3_constraint",
+      "knee_angle_l_beta_translation2_constraint",
+      "knee_angle_l_beta_translation1_constraint",
+      "knee_angle_l_beta_rotation1_constraint"
+    ],
+    "contact_geoms": [
+      {
+        "geom": "floor",
+        "body": "world",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "r_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "l_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_r",
+        "body": "femur_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_r",
+        "body": "tibia_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_l",
+        "body": "femur_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_l",
+        "body": "tibia_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "sacrum",
+        "body": "sacrum",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "skull",
+        "body": "head_neck",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "pelvis_tz",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -3.0,
+          3.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0
+      },
+      {
+        "name": "pelvis_ty",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -1.0,
+          2.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1
+      },
+      {
+        "name": "pelvis_tx",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -5.0,
+          5.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2
+      },
+      {
+        "name": "pelvis_tilt",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 3,
+        "dofadr": 3
+      },
+      {
+        "name": "pelvis_list",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 4,
+        "dofadr": 4
+      },
+      {
+        "name": "pelvis_rotation",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 5,
+        "dofadr": 5
+      },
+      {
+        "name": "hip_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 6,
+        "dofadr": 6
+      },
+      {
+        "name": "hip_adduction_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 7,
+        "dofadr": 7
+      },
+      {
+        "name": "hip_rotation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 8,
+        "dofadr": 8
+      },
+      {
+        "name": "knee_angle_r_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00187973,
+          0.00365968
+        ],
+        "qposadr": 9,
+        "dofadr": 9
+      },
+      {
+        "name": "knee_angle_r_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          7.69254e-11,
+          0.006792
+        ],
+        "qposadr": 10,
+        "dofadr": 10
+      },
+      {
+        "name": "knee_angle_r_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 11,
+        "dofadr": 11
+      },
+      {
+        "name": "knee_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 12,
+        "dofadr": 12
+      },
+      {
+        "name": "knee_angle_r_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 13,
+        "dofadr": 13
+      },
+      {
+        "name": "knee_angle_r_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          1.08939e-08,
+          0.262788
+        ],
+        "qposadr": 14,
+        "dofadr": 14
+      },
+      {
+        "name": "ankle_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 15,
+        "dofadr": 15
+      },
+      {
+        "name": "subtalar_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 16,
+        "dofadr": 16
+      },
+      {
+        "name": "mtp_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 17,
+        "dofadr": 17
+      },
+      {
+        "name": "knee_angle_r_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 18,
+        "dofadr": 18
+      },
+      {
+        "name": "knee_angle_r_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 19,
+        "dofadr": 19
+      },
+      {
+        "name": "knee_angle_r_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 20,
+        "dofadr": 20
+      },
+      {
+        "name": "hip_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 21,
+        "dofadr": 21
+      },
+      {
+        "name": "hip_adduction_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 22,
+        "dofadr": 22
+      },
+      {
+        "name": "hip_rotation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 23,
+        "dofadr": 23
+      },
+      {
+        "name": "knee_angle_l_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00365968,
+          0.00187973
+        ],
+        "qposadr": 24,
+        "dofadr": 24
+      },
+      {
+        "name": "knee_angle_l_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.006792,
+          -7.69254e-11
+        ],
+        "qposadr": 25,
+        "dofadr": 25
+      },
+      {
+        "name": "knee_angle_l_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 26,
+        "dofadr": 26
+      },
+      {
+        "name": "knee_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 27,
+        "dofadr": 27
+      },
+      {
+        "name": "knee_angle_l_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 28,
+        "dofadr": 28
+      },
+      {
+        "name": "knee_angle_l_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.262788,
+          -1.08939e-08
+        ],
+        "qposadr": 29,
+        "dofadr": 29
+      },
+      {
+        "name": "ankle_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 30,
+        "dofadr": 30
+      },
+      {
+        "name": "subtalar_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 31,
+        "dofadr": 31
+      },
+      {
+        "name": "mtp_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 32,
+        "dofadr": 32
+      },
+      {
+        "name": "knee_angle_l_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 33,
+        "dofadr": 33
+      },
+      {
+        "name": "knee_angle_l_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 34,
+        "dofadr": 34
+      },
+      {
+        "name": "knee_angle_l_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 35,
+        "dofadr": 35
+      }
+    ],
+    "actuator_count": 578,
+    "actuators_sample_first5": [
+      {
+        "name": "addbrev_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addlong_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagDist_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagIsch_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagMid_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "actuators_sample_last5": [
+      {
+        "name": "IntIC_IS9_5_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "ctrlrange_unique": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "MS-Human-700-TrainUnlockedTilt.xml": {
+    "nq": 36,
+    "nv": 36,
+    "nu": 578,
+    "na": 578,
+    "nbody": 81,
+    "njnt": 36,
+    "ngeom": 349,
+    "nsensor": 0,
+    "neq": 27,
+    "ntendon": 606,
+    "timestep": 0.002,
+    "fps_single_thread": 4192.2,
+    "bodies": [
+      "world",
+      "pelvis",
+      "femur_r",
+      "tibia_r",
+      "talus_r",
+      "calcn_r",
+      "toes_r",
+      "patella_r",
+      "femur_l",
+      "tibia_l",
+      "talus_l",
+      "calcn_l",
+      "toes_l",
+      "patella_l",
+      "sacrum",
+      "Abdomen",
+      "lumbar5",
+      "lumbar4",
+      "lumbar3",
+      "lumbar2",
+      "lumbar1",
+      "thoracic12",
+      "thoracic11",
+      "thoracic10",
+      "thoracic9",
+      "thoracic8",
+      "thoracic7",
+      "thoracic6",
+      "thoracic5",
+      "thoracic4",
+      "thoracic3",
+      "thoracic2",
+      "thoracic1",
+      "head_neck",
+      "sternum",
+      "clavicle_r",
+      "clavphant_r",
+      "scapula_r",
+      "scapphant_r",
+      "humphant_r",
+      "humphant1_r",
+      "humerus_r",
+      "ulna_r",
+      "radius_r",
+      "proximal_row_r",
+      "hand_r",
+      "clavicle_l",
+      "clavphant_l",
+      "scapula_l",
+      "scapphant_l",
+      "humphant_l",
+      "humphant1_l",
+      "humerus_l",
+      "ulna_l",
+      "radius_l",
+      "proximal_row_l",
+      "hand_l",
+      "rib1_R",
+      "rib1_L",
+      "rib2_R",
+      "rib2_L",
+      "rib3_R",
+      "rib3_L",
+      "rib4_R",
+      "rib4_L",
+      "rib5_R",
+      "rib5_L",
+      "rib6_R",
+      "rib6_L",
+      "rib7_R",
+      "rib7_L",
+      "rib8_R",
+      "rib8_L",
+      "rib9_R",
+      "rib9_L",
+      "rib10_R",
+      "rib10_L",
+      "rib11_R",
+      "rib11_L",
+      "rib12_R",
+      "rib12_L"
+    ],
+    "cameras": [
+      "record_camera"
+    ],
+    "sensors": [],
+    "equality_constraints": [
+      "weld_calcn_r",
+      "weld_calcn_l",
+      "lock_pelvis_rot",
+      "lock_pelvis_list",
+      "lock_pelvis_tz",
+      "lock_hip_add_r",
+      "lock_hip_add_l",
+      "lock_hip_rot_r",
+      "lock_hip_rot_l",
+      "lock_subtalar_r",
+      "lock_subtalar_l",
+      "knee_angle_r_translation3_constraint",
+      "knee_angle_r_translation2_constraint",
+      "knee_angle_r_translation1_constraint",
+      "knee_angle_r_rotation2_constraint",
+      "knee_angle_r_rotation3_constraint",
+      "knee_angle_r_beta_translation2_constraint",
+      "knee_angle_r_beta_translation1_constraint",
+      "knee_angle_r_beta_rotation1_constraint",
+      "knee_angle_l_translation3_constraint",
+      "knee_angle_l_translation2_constraint",
+      "knee_angle_l_translation1_constraint",
+      "knee_angle_l_rotation2_constraint",
+      "knee_angle_l_rotation3_constraint",
+      "knee_angle_l_beta_translation2_constraint",
+      "knee_angle_l_beta_translation1_constraint",
+      "knee_angle_l_beta_rotation1_constraint"
+    ],
+    "contact_geoms": [
+      {
+        "geom": "floor",
+        "body": "world",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "r_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "l_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_r",
+        "body": "femur_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_r",
+        "body": "tibia_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_l",
+        "body": "femur_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_l",
+        "body": "tibia_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "sacrum",
+        "body": "sacrum",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "skull",
+        "body": "head_neck",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "pelvis_tz",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -3.0,
+          3.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0
+      },
+      {
+        "name": "pelvis_ty",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -1.0,
+          2.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1
+      },
+      {
+        "name": "pelvis_tx",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -5.0,
+          5.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2
+      },
+      {
+        "name": "pelvis_tilt",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 3,
+        "dofadr": 3
+      },
+      {
+        "name": "pelvis_list",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 4,
+        "dofadr": 4
+      },
+      {
+        "name": "pelvis_rotation",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 5,
+        "dofadr": 5
+      },
+      {
+        "name": "hip_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 6,
+        "dofadr": 6
+      },
+      {
+        "name": "hip_adduction_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 7,
+        "dofadr": 7
+      },
+      {
+        "name": "hip_rotation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 8,
+        "dofadr": 8
+      },
+      {
+        "name": "knee_angle_r_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00187973,
+          0.00365968
+        ],
+        "qposadr": 9,
+        "dofadr": 9
+      },
+      {
+        "name": "knee_angle_r_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          7.69254e-11,
+          0.006792
+        ],
+        "qposadr": 10,
+        "dofadr": 10
+      },
+      {
+        "name": "knee_angle_r_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 11,
+        "dofadr": 11
+      },
+      {
+        "name": "knee_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 12,
+        "dofadr": 12
+      },
+      {
+        "name": "knee_angle_r_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 13,
+        "dofadr": 13
+      },
+      {
+        "name": "knee_angle_r_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          1.08939e-08,
+          0.262788
+        ],
+        "qposadr": 14,
+        "dofadr": 14
+      },
+      {
+        "name": "ankle_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 15,
+        "dofadr": 15
+      },
+      {
+        "name": "subtalar_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 16,
+        "dofadr": 16
+      },
+      {
+        "name": "mtp_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 17,
+        "dofadr": 17
+      },
+      {
+        "name": "knee_angle_r_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 18,
+        "dofadr": 18
+      },
+      {
+        "name": "knee_angle_r_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 19,
+        "dofadr": 19
+      },
+      {
+        "name": "knee_angle_r_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 20,
+        "dofadr": 20
+      },
+      {
+        "name": "hip_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 21,
+        "dofadr": 21
+      },
+      {
+        "name": "hip_adduction_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 22,
+        "dofadr": 22
+      },
+      {
+        "name": "hip_rotation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 23,
+        "dofadr": 23
+      },
+      {
+        "name": "knee_angle_l_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00365968,
+          0.00187973
+        ],
+        "qposadr": 24,
+        "dofadr": 24
+      },
+      {
+        "name": "knee_angle_l_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.006792,
+          -7.69254e-11
+        ],
+        "qposadr": 25,
+        "dofadr": 25
+      },
+      {
+        "name": "knee_angle_l_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 26,
+        "dofadr": 26
+      },
+      {
+        "name": "knee_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 27,
+        "dofadr": 27
+      },
+      {
+        "name": "knee_angle_l_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 28,
+        "dofadr": 28
+      },
+      {
+        "name": "knee_angle_l_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.262788,
+          -1.08939e-08
+        ],
+        "qposadr": 29,
+        "dofadr": 29
+      },
+      {
+        "name": "ankle_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 30,
+        "dofadr": 30
+      },
+      {
+        "name": "subtalar_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 31,
+        "dofadr": 31
+      },
+      {
+        "name": "mtp_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 32,
+        "dofadr": 32
+      },
+      {
+        "name": "knee_angle_l_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 33,
+        "dofadr": 33
+      },
+      {
+        "name": "knee_angle_l_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 34,
+        "dofadr": 34
+      },
+      {
+        "name": "knee_angle_l_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 35,
+        "dofadr": 35
+      }
+    ],
+    "actuator_count": 578,
+    "actuators_sample_first5": [
+      {
+        "name": "addbrev_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addlong_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagDist_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagIsch_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagMid_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "actuators_sample_last5": [
+      {
+        "name": "IntIC_IS9_5_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "ctrlrange_unique": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "MS-Human-700-Locomotion.xml": {
+    "nq": 36,
+    "nv": 36,
+    "nu": 100,
+    "na": 100,
+    "nbody": 81,
+    "njnt": 36,
+    "ngeom": 349,
+    "nsensor": 0,
+    "neq": 16,
+    "ntendon": 100,
+    "timestep": 0.002,
+    "fps_single_thread": 9155.9,
+    "bodies": [
+      "world",
+      "pelvis",
+      "femur_r",
+      "tibia_r",
+      "talus_r",
+      "calcn_r",
+      "toes_r",
+      "patella_r",
+      "femur_l",
+      "tibia_l",
+      "talus_l",
+      "calcn_l",
+      "toes_l",
+      "patella_l",
+      "sacrum",
+      "Abdomen",
+      "lumbar5",
+      "lumbar4",
+      "lumbar3",
+      "lumbar2",
+      "lumbar1",
+      "thoracic12",
+      "thoracic11",
+      "thoracic10",
+      "thoracic9",
+      "thoracic8",
+      "thoracic7",
+      "thoracic6",
+      "thoracic5",
+      "thoracic4",
+      "thoracic3",
+      "thoracic2",
+      "thoracic1",
+      "head_neck",
+      "sternum",
+      "clavicle_r",
+      "clavphant_r",
+      "scapula_r",
+      "scapphant_r",
+      "humphant_r",
+      "humphant1_r",
+      "humerus_r",
+      "ulna_r",
+      "radius_r",
+      "proximal_row_r",
+      "hand_r",
+      "clavicle_l",
+      "clavphant_l",
+      "scapula_l",
+      "scapphant_l",
+      "humphant_l",
+      "humphant1_l",
+      "humerus_l",
+      "ulna_l",
+      "radius_l",
+      "proximal_row_l",
+      "hand_l",
+      "rib1_R",
+      "rib1_L",
+      "rib2_R",
+      "rib2_L",
+      "rib3_R",
+      "rib3_L",
+      "rib4_R",
+      "rib4_L",
+      "rib5_R",
+      "rib5_L",
+      "rib6_R",
+      "rib6_L",
+      "rib7_R",
+      "rib7_L",
+      "rib8_R",
+      "rib8_L",
+      "rib9_R",
+      "rib9_L",
+      "rib10_R",
+      "rib10_L",
+      "rib11_R",
+      "rib11_L",
+      "rib12_R",
+      "rib12_L"
+    ],
+    "cameras": [
+      "record_camera"
+    ],
+    "sensors": [],
+    "equality_constraints": [
+      "knee_angle_r_translation3_constraint",
+      "knee_angle_r_translation2_constraint",
+      "knee_angle_r_translation1_constraint",
+      "knee_angle_r_rotation2_constraint",
+      "knee_angle_r_rotation3_constraint",
+      "knee_angle_r_beta_translation2_constraint",
+      "knee_angle_r_beta_translation1_constraint",
+      "knee_angle_r_beta_rotation1_constraint",
+      "knee_angle_l_translation3_constraint",
+      "knee_angle_l_translation2_constraint",
+      "knee_angle_l_translation1_constraint",
+      "knee_angle_l_rotation2_constraint",
+      "knee_angle_l_rotation3_constraint",
+      "knee_angle_l_beta_translation2_constraint",
+      "knee_angle_l_beta_translation1_constraint",
+      "knee_angle_l_beta_rotation1_constraint"
+    ],
+    "contact_geoms": [
+      {
+        "geom": "floor",
+        "body": "world",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "r_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "l_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_r",
+        "body": "femur_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_r",
+        "body": "tibia_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_l",
+        "body": "femur_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_l",
+        "body": "tibia_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "sacrum",
+        "body": "sacrum",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "skull",
+        "body": "head_neck",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "pelvis_tz",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -3.0,
+          3.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0
+      },
+      {
+        "name": "pelvis_ty",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -1.0,
+          2.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1
+      },
+      {
+        "name": "pelvis_tx",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -5.0,
+          5.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2
+      },
+      {
+        "name": "pelvis_tilt",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 3,
+        "dofadr": 3
+      },
+      {
+        "name": "pelvis_list",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 4,
+        "dofadr": 4
+      },
+      {
+        "name": "pelvis_rotation",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 5,
+        "dofadr": 5
+      },
+      {
+        "name": "hip_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 6,
+        "dofadr": 6
+      },
+      {
+        "name": "hip_adduction_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 7,
+        "dofadr": 7
+      },
+      {
+        "name": "hip_rotation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 8,
+        "dofadr": 8
+      },
+      {
+        "name": "knee_angle_r_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00187973,
+          0.00365968
+        ],
+        "qposadr": 9,
+        "dofadr": 9
+      },
+      {
+        "name": "knee_angle_r_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          7.69254e-11,
+          0.006792
+        ],
+        "qposadr": 10,
+        "dofadr": 10
+      },
+      {
+        "name": "knee_angle_r_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 11,
+        "dofadr": 11
+      },
+      {
+        "name": "knee_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 12,
+        "dofadr": 12
+      },
+      {
+        "name": "knee_angle_r_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 13,
+        "dofadr": 13
+      },
+      {
+        "name": "knee_angle_r_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          1.08939e-08,
+          0.262788
+        ],
+        "qposadr": 14,
+        "dofadr": 14
+      },
+      {
+        "name": "ankle_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 15,
+        "dofadr": 15
+      },
+      {
+        "name": "subtalar_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 16,
+        "dofadr": 16
+      },
+      {
+        "name": "mtp_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 17,
+        "dofadr": 17
+      },
+      {
+        "name": "knee_angle_r_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 18,
+        "dofadr": 18
+      },
+      {
+        "name": "knee_angle_r_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 19,
+        "dofadr": 19
+      },
+      {
+        "name": "knee_angle_r_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 20,
+        "dofadr": 20
+      },
+      {
+        "name": "hip_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 21,
+        "dofadr": 21
+      },
+      {
+        "name": "hip_adduction_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 22,
+        "dofadr": 22
+      },
+      {
+        "name": "hip_rotation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 23,
+        "dofadr": 23
+      },
+      {
+        "name": "knee_angle_l_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00365968,
+          0.00187973
+        ],
+        "qposadr": 24,
+        "dofadr": 24
+      },
+      {
+        "name": "knee_angle_l_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.006792,
+          -7.69254e-11
+        ],
+        "qposadr": 25,
+        "dofadr": 25
+      },
+      {
+        "name": "knee_angle_l_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 26,
+        "dofadr": 26
+      },
+      {
+        "name": "knee_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 27,
+        "dofadr": 27
+      },
+      {
+        "name": "knee_angle_l_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 28,
+        "dofadr": 28
+      },
+      {
+        "name": "knee_angle_l_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.262788,
+          -1.08939e-08
+        ],
+        "qposadr": 29,
+        "dofadr": 29
+      },
+      {
+        "name": "ankle_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 30,
+        "dofadr": 30
+      },
+      {
+        "name": "subtalar_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 31,
+        "dofadr": 31
+      },
+      {
+        "name": "mtp_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 32,
+        "dofadr": 32
+      },
+      {
+        "name": "knee_angle_l_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 33,
+        "dofadr": 33
+      },
+      {
+        "name": "knee_angle_l_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 34,
+        "dofadr": 34
+      },
+      {
+        "name": "knee_angle_l_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 35,
+        "dofadr": 35
+      }
+    ],
+    "actuator_count": 100,
+    "actuators_sample_first5": [
+      {
+        "name": "addbrev_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addlong_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagDist_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagIsch_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagMid_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "actuators_sample_last5": [
+      {
+        "name": "Ps_L3_L4_IVD_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L4_TP_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L4_L5_IVD_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L5_TP_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "Ps_L5_VB_l",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "ctrlrange_unique": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  },
+  "MS-Human-700.xml": {
+    "nq": 85,
+    "nv": 85,
+    "nu": 700,
+    "na": 700,
+    "nbody": 81,
+    "njnt": 85,
+    "ngeom": 349,
+    "nsensor": 0,
+    "neq": 42,
+    "ntendon": 700,
+    "timestep": 0.002,
+    "fps_single_thread": 2200.3,
+    "bodies": [
+      "world",
+      "pelvis",
+      "femur_r",
+      "tibia_r",
+      "talus_r",
+      "calcn_r",
+      "toes_r",
+      "patella_r",
+      "femur_l",
+      "tibia_l",
+      "talus_l",
+      "calcn_l",
+      "toes_l",
+      "patella_l",
+      "sacrum",
+      "Abdomen",
+      "lumbar5",
+      "lumbar4",
+      "lumbar3",
+      "lumbar2",
+      "lumbar1",
+      "thoracic12",
+      "thoracic11",
+      "thoracic10",
+      "thoracic9",
+      "thoracic8",
+      "thoracic7",
+      "thoracic6",
+      "thoracic5",
+      "thoracic4",
+      "thoracic3",
+      "thoracic2",
+      "thoracic1",
+      "head_neck",
+      "sternum",
+      "clavicle_r",
+      "clavphant_r",
+      "scapula_r",
+      "scapphant_r",
+      "humphant_r",
+      "humphant1_r",
+      "humerus_r",
+      "ulna_r",
+      "radius_r",
+      "proximal_row_r",
+      "hand_r",
+      "clavicle_l",
+      "clavphant_l",
+      "scapula_l",
+      "scapphant_l",
+      "humphant_l",
+      "humphant1_l",
+      "humerus_l",
+      "ulna_l",
+      "radius_l",
+      "proximal_row_l",
+      "hand_l",
+      "rib1_R",
+      "rib1_L",
+      "rib2_R",
+      "rib2_L",
+      "rib3_R",
+      "rib3_L",
+      "rib4_R",
+      "rib4_L",
+      "rib5_R",
+      "rib5_L",
+      "rib6_R",
+      "rib6_L",
+      "rib7_R",
+      "rib7_L",
+      "rib8_R",
+      "rib8_L",
+      "rib9_R",
+      "rib9_L",
+      "rib10_R",
+      "rib10_L",
+      "rib11_R",
+      "rib11_L",
+      "rib12_R",
+      "rib12_L"
+    ],
+    "cameras": [
+      "record_camera"
+    ],
+    "sensors": [],
+    "equality_constraints": [
+      "knee_angle_r_translation3_constraint",
+      "knee_angle_r_translation2_constraint",
+      "knee_angle_r_translation1_constraint",
+      "knee_angle_r_rotation2_constraint",
+      "knee_angle_r_rotation3_constraint",
+      "knee_angle_r_beta_translation2_constraint",
+      "knee_angle_r_beta_translation1_constraint",
+      "knee_angle_r_beta_rotation1_constraint",
+      "knee_angle_l_translation3_constraint",
+      "knee_angle_l_translation2_constraint",
+      "knee_angle_l_translation1_constraint",
+      "knee_angle_l_rotation2_constraint",
+      "knee_angle_l_rotation3_constraint",
+      "knee_angle_l_beta_translation2_constraint",
+      "knee_angle_l_beta_translation1_constraint",
+      "knee_angle_l_beta_rotation1_constraint",
+      "sternoclavicular_r2_con_r",
+      "sternoclavicular_r3_con_r",
+      "unrotscap_r2_con_r",
+      "unrotscap_r3_con_r",
+      "acromioclavicular_r1_con_r",
+      "acromioclavicular_r2_con_r",
+      "acromioclavicular_r3_con_r",
+      "unrothum_r1_con_r",
+      "unrothum_r2_con_r",
+      "unrothum_r3_con_r",
+      "shoulder1_r2_con_r",
+      "wrist_hand_r1_con_r",
+      "wrist_hand_r3_con_r",
+      "sternoclavicular_r2_con_l",
+      "sternoclavicular_r3_con_l",
+      "unrotscap_r2_con_l",
+      "unrotscap_r3_con_l",
+      "acromioclavicular_r1_con",
+      "acromioclavicular_r2_con_l",
+      "acromioclavicular_r3_con_l",
+      "unrothum_r1_con_l",
+      "unrothum_r2_con_l",
+      "unrothum_r3_con_l",
+      "shoulder1_r2_con_l",
+      "wrist_hand_r1_con_l",
+      "wrist_hand_r3_con_l"
+    ],
+    "contact_geoms": [
+      {
+        "geom": "floor",
+        "body": "world",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "r_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "l_pelvis",
+        "body": "pelvis",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_r",
+        "body": "femur_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_r",
+        "body": "tibia_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_r",
+        "body": "calcn_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_r",
+        "body": "toes_r",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "femur_skin_l",
+        "body": "femur_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "tibia_skin_l",
+        "body": "tibia_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_1_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_2_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "calcn_skin_3_l",
+        "body": "calcn_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_1_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "toes_skin_2_l",
+        "body": "toes_l",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "sacrum",
+        "body": "sacrum",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      },
+      {
+        "geom": "skull",
+        "body": "head_neck",
+        "contype": 1,
+        "conaffinity": 1,
+        "friction": [
+          1.0,
+          0.005,
+          0.0001
+        ]
+      }
+    ],
+    "joints": [
+      {
+        "name": "pelvis_tz",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -3.0,
+          3.0
+        ],
+        "qposadr": 0,
+        "dofadr": 0
+      },
+      {
+        "name": "pelvis_ty",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -1.0,
+          2.0
+        ],
+        "qposadr": 1,
+        "dofadr": 1
+      },
+      {
+        "name": "pelvis_tx",
+        "type": 2,
+        "limited": false,
+        "range": [
+          -5.0,
+          5.0
+        ],
+        "qposadr": 2,
+        "dofadr": 2
+      },
+      {
+        "name": "pelvis_tilt",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 3,
+        "dofadr": 3
+      },
+      {
+        "name": "pelvis_list",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 4,
+        "dofadr": 4
+      },
+      {
+        "name": "pelvis_rotation",
+        "type": 3,
+        "limited": false,
+        "range": [
+          -1.5708,
+          1.5708
+        ],
+        "qposadr": 5,
+        "dofadr": 5
+      },
+      {
+        "name": "hip_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 6,
+        "dofadr": 6
+      },
+      {
+        "name": "hip_adduction_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 7,
+        "dofadr": 7
+      },
+      {
+        "name": "hip_rotation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 8,
+        "dofadr": 8
+      },
+      {
+        "name": "knee_angle_r_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00187973,
+          0.00365968
+        ],
+        "qposadr": 9,
+        "dofadr": 9
+      },
+      {
+        "name": "knee_angle_r_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          7.69254e-11,
+          0.006792
+        ],
+        "qposadr": 10,
+        "dofadr": 10
+      },
+      {
+        "name": "knee_angle_r_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 11,
+        "dofadr": 11
+      },
+      {
+        "name": "knee_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 12,
+        "dofadr": 12
+      },
+      {
+        "name": "knee_angle_r_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 13,
+        "dofadr": 13
+      },
+      {
+        "name": "knee_angle_r_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          1.08939e-08,
+          0.262788
+        ],
+        "qposadr": 14,
+        "dofadr": 14
+      },
+      {
+        "name": "ankle_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 15,
+        "dofadr": 15
+      },
+      {
+        "name": "subtalar_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 16,
+        "dofadr": 16
+      },
+      {
+        "name": "mtp_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 17,
+        "dofadr": 17
+      },
+      {
+        "name": "knee_angle_r_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 18,
+        "dofadr": 18
+      },
+      {
+        "name": "knee_angle_r_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 19,
+        "dofadr": 19
+      },
+      {
+        "name": "knee_angle_r_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 20,
+        "dofadr": 20
+      },
+      {
+        "name": "hip_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.52,
+          2.0
+        ],
+        "qposadr": 21,
+        "dofadr": 21
+      },
+      {
+        "name": "hip_adduction_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.85,
+          0.5
+        ],
+        "qposadr": 22,
+        "dofadr": 22
+      },
+      {
+        "name": "hip_rotation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.65,
+          0.65
+        ],
+        "qposadr": 23,
+        "dofadr": 23
+      },
+      {
+        "name": "knee_angle_l_translation3",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.00365968,
+          0.00187973
+        ],
+        "qposadr": 24,
+        "dofadr": 24
+      },
+      {
+        "name": "knee_angle_l_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.006792,
+          -7.69254e-11
+        ],
+        "qposadr": 25,
+        "dofadr": 25
+      },
+      {
+        "name": "knee_angle_l_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          9.53733e-08,
+          0.00159883
+        ],
+        "qposadr": 26,
+        "dofadr": 26
+      },
+      {
+        "name": "knee_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.4
+        ],
+        "qposadr": 27,
+        "dofadr": 27
+      },
+      {
+        "name": "knee_angle_l_rotation2",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.00167821,
+          0.0335354
+        ],
+        "qposadr": 28,
+        "dofadr": 28
+      },
+      {
+        "name": "knee_angle_l_rotation3",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.262788,
+          -1.08939e-08
+        ],
+        "qposadr": 29,
+        "dofadr": 29
+      },
+      {
+        "name": "ankle_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.68,
+          0.52
+        ],
+        "qposadr": 30,
+        "dofadr": 30
+      },
+      {
+        "name": "subtalar_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.34,
+          0.34
+        ],
+        "qposadr": 31,
+        "dofadr": 31
+      },
+      {
+        "name": "mtp_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 32,
+        "dofadr": 32
+      },
+      {
+        "name": "knee_angle_l_beta_translation2",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0408267,
+          -0.0108281
+        ],
+        "qposadr": 33,
+        "dofadr": 33
+      },
+      {
+        "name": "knee_angle_l_beta_translation1",
+        "type": 2,
+        "limited": true,
+        "range": [
+          -0.0227731,
+          0.0524192
+        ],
+        "qposadr": 34,
+        "dofadr": 34
+      },
+      {
+        "name": "knee_angle_l_beta_rotation1",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.79241,
+          0.010506
+        ],
+        "qposadr": 35,
+        "dofadr": 35
+      },
+      {
+        "name": "L5_S1_FE",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 36,
+        "dofadr": 36
+      },
+      {
+        "name": "L5_S1_LB",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 37,
+        "dofadr": 37
+      },
+      {
+        "name": "L5_S1_AR",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 38,
+        "dofadr": 38
+      },
+      {
+        "name": "T12_L1_FE",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 39,
+        "dofadr": 39
+      },
+      {
+        "name": "T12_L1_LB",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 40,
+        "dofadr": 40
+      },
+      {
+        "name": "T12_L1_AR",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 41,
+        "dofadr": 41
+      },
+      {
+        "name": "T1_head_neck_FE",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.5,
+          0.5
+        ],
+        "qposadr": 42,
+        "dofadr": 42
+      },
+      {
+        "name": "T1_head_neck_LB",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 43,
+        "dofadr": 43
+      },
+      {
+        "name": "T1_head_neck_AR",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.3,
+          0.3
+        ],
+        "qposadr": 44,
+        "dofadr": 44
+      },
+      {
+        "name": "sternoclavicular_r2_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 45,
+        "dofadr": 45
+      },
+      {
+        "name": "sternoclavicular_r3_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 46,
+        "dofadr": 46
+      },
+      {
+        "name": "unrotscap_r3_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 47,
+        "dofadr": 47
+      },
+      {
+        "name": "unrotscap_r2_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 48,
+        "dofadr": 48
+      },
+      {
+        "name": "acromioclavicular_r2_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 49,
+        "dofadr": 49
+      },
+      {
+        "name": "acromioclavicular_r3_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 50,
+        "dofadr": 50
+      },
+      {
+        "name": "acromioclavicular_r1_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 51,
+        "dofadr": 51
+      },
+      {
+        "name": "unrothum_r1_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 52,
+        "dofadr": 52
+      },
+      {
+        "name": "unrothum_r3_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 53,
+        "dofadr": 53
+      },
+      {
+        "name": "unrothum_r2_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 54,
+        "dofadr": 54
+      },
+      {
+        "name": "elv_angle_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.6,
+          2.2
+        ],
+        "qposadr": 55,
+        "dofadr": 55
+      },
+      {
+        "name": "shoulder_elv_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          3.1
+        ],
+        "qposadr": 56,
+        "dofadr": 56
+      },
+      {
+        "name": "shoulder1_r2_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 57,
+        "dofadr": 57
+      },
+      {
+        "name": "shoulder_rot_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.8,
+          1.6
+        ],
+        "qposadr": 58,
+        "dofadr": 58
+      },
+      {
+        "name": "elbow_flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.2
+        ],
+        "qposadr": 59,
+        "dofadr": 59
+      },
+      {
+        "name": "pro_sup_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.5,
+          1.5
+        ],
+        "qposadr": 60,
+        "dofadr": 60
+      },
+      {
+        "name": "deviation_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.17,
+          0.43
+        ],
+        "qposadr": 61,
+        "dofadr": 61
+      },
+      {
+        "name": "flexion_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.6,
+          0.6
+        ],
+        "qposadr": 62,
+        "dofadr": 62
+      },
+      {
+        "name": "wrist_hand_r1_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 63,
+        "dofadr": 63
+      },
+      {
+        "name": "wrist_hand_r3_r",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 64,
+        "dofadr": 64
+      },
+      {
+        "name": "sternoclavicular_r2_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 65,
+        "dofadr": 65
+      },
+      {
+        "name": "sternoclavicular_r3_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 66,
+        "dofadr": 66
+      },
+      {
+        "name": "unrotscap_r3_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 67,
+        "dofadr": 67
+      },
+      {
+        "name": "unrotscap_r2_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 68,
+        "dofadr": 68
+      },
+      {
+        "name": "acromioclavicular_r2_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 69,
+        "dofadr": 69
+      },
+      {
+        "name": "acromioclavicular_r3_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 70,
+        "dofadr": 70
+      },
+      {
+        "name": "acromioclavicular_r1_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 71,
+        "dofadr": 71
+      },
+      {
+        "name": "unrothum_r1_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 72,
+        "dofadr": 72
+      },
+      {
+        "name": "unrothum_r3_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 73,
+        "dofadr": 73
+      },
+      {
+        "name": "unrothum_r2_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 74,
+        "dofadr": 74
+      },
+      {
+        "name": "elv_angle_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.6,
+          2.2
+        ],
+        "qposadr": 75,
+        "dofadr": 75
+      },
+      {
+        "name": "shoulder_elv_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          3.1
+        ],
+        "qposadr": 76,
+        "dofadr": 76
+      },
+      {
+        "name": "shoulder1_r2_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 77,
+        "dofadr": 77
+      },
+      {
+        "name": "shoulder_rot_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.8,
+          1.6
+        ],
+        "qposadr": 78,
+        "dofadr": 78
+      },
+      {
+        "name": "elbow_flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          0.0,
+          2.2
+        ],
+        "qposadr": 79,
+        "dofadr": 79
+      },
+      {
+        "name": "pro_sup_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -1.5,
+          1.5
+        ],
+        "qposadr": 80,
+        "dofadr": 80
+      },
+      {
+        "name": "deviation_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.17,
+          0.43
+        ],
+        "qposadr": 81,
+        "dofadr": 81
+      },
+      {
+        "name": "flexion_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -0.6,
+          0.6
+        ],
+        "qposadr": 82,
+        "dofadr": 82
+      },
+      {
+        "name": "wrist_hand_r1_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 83,
+        "dofadr": 83
+      },
+      {
+        "name": "wrist_hand_r3_l",
+        "type": 3,
+        "limited": true,
+        "range": [
+          -3.14,
+          3.14
+        ],
+        "qposadr": 84,
+        "dofadr": 84
+      }
+    ],
+    "actuator_count": 700,
+    "actuators_sample_first5": [
+      {
+        "name": "addbrev_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addlong_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagDist_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagIsch_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "addmagMid_r",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "actuators_sample_last5": [
+      {
+        "name": "IntIC_IS9_5_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS10_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_1_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      },
+      {
+        "name": "IntIC_IS11_3_L",
+        "ctrlrange": [
+          0.0,
+          1.0
+        ],
+        "ctrllimited": true
+      }
+    ],
+    "ctrlrange_unique": [
+      [
+        0.0,
+        1.0
+      ]
+    ]
+  }
+}

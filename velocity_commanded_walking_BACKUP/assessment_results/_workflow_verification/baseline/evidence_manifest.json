@@ -1,0 +1,99 @@
+{
+  "experiment_name": "baseline",
+  "training_summary": {
+    "experiment_name": "baseline",
+    "seed": 42,
+    "device": "cpu",
+    "total_timesteps_target": 4096,
+    "global_steps_completed": 4096,
+    "episodes_completed": 66,
+    "wall_time_sec": 47.59,
+    "mean_fps": 86.1,
+    "best_mean_reward": 155.74921318949487,
+    "final_mean_reward": 153.32468910217284,
+    "final_mean_ep_len": 60.12,
+    "final_mean_vel_mae": 0.6961982548404713,
+    "termination_counts": {
+      "excessive_pitch": 66
+    },
+    "curriculum_transitions": [],
+    "checkpoints": {
+      "best": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\best_model.pt",
+      "final": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\final_model.pt",
+      "latest": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\latest_model.pt"
+    },
+    "log_dir": "assessment_results\\_workflow_verification\\baseline\\logs",
+    "status": "complete"
+  },
+  "episodes": 66,
+  "termination_reasons": {
+    "excessive_pitch": 66
+  },
+  "early_termination_rate": 1.0,
+  "videos": {
+    "intermediate": {
+      "video_file": "intermediate_policy.mp4",
+      "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\_workflow_verification\\baseline\\videos\\intermediate_policy.mp4",
+      "policy_mode": "trained",
+      "checkpoint": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\step_2048.pt",
+      "command_velocity": "0.5",
+      "frames_recorded": 65,
+      "steps_completed": 64,
+      "duration_s": 0.64,
+      "mean_actual_vx": -0.2029,
+      "vel_mae": 0.7029,
+      "distance_x_m": -0.1409,
+      "total_reward": 153.23,
+      "terminated_early": true,
+      "termination_reason": "excessive_pitch",
+      "checkpoint_stage": "intermediate"
+    },
+    "best": {
+      "video_file": "best_policy.mp4",
+      "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\_workflow_verification\\baseline\\videos\\best_policy.mp4",
+      "policy_mode": "trained",
+      "checkpoint": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\best_model.pt",
+      "command_velocity": "0.5",
+      "frames_recorded": 65,
+      "steps_completed": 64,
+      "duration_s": 0.64,
+      "mean_actual_vx": -0.2026,
+      "vel_mae": 0.7026,
+      "distance_x_m": -0.1407,
+      "total_reward": 153.42,
+      "terminated_early": true,
+      "termination_reason": "excessive_pitch",
+      "checkpoint_stage": "best"
+    },
+    "final": {
+      "video_file": "final_policy.mp4",
+      "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\_workflow_verification\\baseline\\videos\\final_policy.mp4",
+      "policy_mode": "trained",
+      "checkpoint": "assessment_results\\_workflow_verification\\baseline\\checkpoints\\final_model.pt",
+      "command_velocity": "0.5",
+      "frames_recorded": 65,
+      "steps_completed": 64,
+      "duration_s": 0.64,
+      "mean_actual_vx": -0.2024,
+      "vel_mae": 0.7024,
+      "distance_x_m": -0.1405,
+      "total_reward": 153.42,
+      "terminated_early": true,
+      "termination_reason": "excessive_pitch",
+      "checkpoint_stage": "final"
+    }
+  },
+  "plots": [
+    "assessment_results\\_workflow_verification\\baseline\\plots\\episode_reward.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\episode_length.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\velocity_tracking_error.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\commanded_vs_actual_velocity.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\policy_entropy.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\action_standard_deviation.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\termination_reasons.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\cumulative_fall_rate.png",
+    "assessment_results\\_workflow_verification\\baseline\\plots\\update_reward.png"
+  ],
+  "errors": [],
+  "reused_diagnostic": false
+}

@@ -221,3 +221,8 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+**/.venv/
+.idea/
+velocity_commanded_walking_BACKUP/FINAL_ASSESSMENT_COMPLETE.zip
+velocity_commanded_walking_BACKUP/assessment_results.zip
+velocity_commanded_walking_BACKUP/FINAL_STABLE_WALKING.zip

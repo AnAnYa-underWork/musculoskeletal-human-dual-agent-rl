@@ -1,0 +1,38 @@
+{
+  "experiment_name": "final_stability_attempt",
+  "seed": 42,
+  "device": "cpu",
+  "status": "stopped_early_no_stability_gain",
+  "target_timesteps": 32768,
+  "global_steps_completed": 29696,
+  "latest_checkpoint_global_steps": 24576,
+  "episodes_completed": 496,
+  "wall_time_sec": 104.7,
+  "mean_fps": 283.6,
+  "final_mean_reward": 284.39268454551694,
+  "final_mean_ep_len": 60.34,
+  "final_mean_vel_mae": 0.31207285124910633,
+  "termination_counts": {
+    "excessive_pitch": 496
+  },
+  "stopped_reason": "At 20,480+ logged steps episode duration remained approximately 60 steps with repeated excessive_pitch; the single run was interrupted before its 32,768-step cap.",
+  "checkpoints": {
+    "initial": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\initial_model.pt",
+    "best_evaluation": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\best_stable_walking_model.pt",
+    "final_last_saved": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\final_model.pt",
+    "latest_periodic": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\latest_model.pt"
+  },
+  "selected_checkpoint_evaluation": {
+    "candidate": "step_8192.pt",
+    "checkpoint": "D:\\velocity_commanded_walking_BACKUP\\FINAL_STABLE_WALKING\\checkpoints\\step_8192.pt",
+    "episodes": 10,
+    "fall_rate": 1.0,
+    "mean_episode_duration_s": 0.614,
+    "mean_velocity_mae": 0.6937386747765183,
+    "mean_velocity_rmse": 0.7832302237096325,
+    "walking_success_rate": 0.0,
+    "termination_reasons": {
+      "excessive_pitch": 10
+    }
+  }
+}

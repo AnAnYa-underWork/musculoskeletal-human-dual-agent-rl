@@ -1,0 +1,117 @@
+[
+  {
+    "experiment_name": "experiment_b",
+    "training_summary": {
+      "experiment_name": "experiment_b",
+      "seed": 42,
+      "device": "cpu",
+      "total_timesteps_target": 16384,
+      "global_steps_completed": 16384,
+      "episodes_completed": 271,
+      "wall_time_sec": 52.47,
+      "mean_fps": 312.3,
+      "best_mean_reward": 157.65516096830368,
+      "final_mean_reward": 155.42988599061965,
+      "final_mean_ep_len": 59.72,
+      "final_mean_vel_mae": 0.6707770923822551,
+      "termination_counts": {
+        "excessive_pitch": 271
+      },
+      "curriculum_transitions": [],
+      "checkpoints": {
+        "best": "checkpoints\\_diag_learn\\best_model.pt",
+        "final": "checkpoints\\_diag_learn\\final_model.pt",
+        "latest": "checkpoints\\_diag_learn\\latest_model.pt"
+      },
+      "log_dir": "logs\\_diag_learn",
+      "provenance": "copied from logs/_diag_learn; originals preserved"
+    },
+    "episodes": 271,
+    "termination_reasons": {
+      "excessive_pitch": 271
+    },
+    "early_termination_rate": 1.0,
+    "videos": {
+      "initial": {
+        "video_file": "initial_policy.mp4",
+        "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\initial_policy.mp4",
+        "policy_mode": "trained",
+        "checkpoint": "assessment_results\\experiment_b\\checkpoints\\initial_model.pt",
+        "command_velocity": "0.5",
+        "frames_recorded": 65,
+        "steps_completed": 64,
+        "duration_s": 0.64,
+        "mean_actual_vx": -0.2043,
+        "vel_mae": 0.7043,
+        "distance_x_m": -0.1422,
+        "total_reward": 153.19,
+        "terminated_early": true,
+        "termination_reason": "excessive_pitch"
+      },
+      "intermediate": {
+        "video_file": "intermediate_policy.mp4",
+        "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\intermediate_policy.mp4",
+        "policy_mode": "trained",
+        "checkpoint": "assessment_results\\experiment_b\\checkpoints\\step_8192.pt",
+        "command_velocity": "0.5",
+        "frames_recorded": 64,
+        "steps_completed": 63,
+        "duration_s": 0.63,
+        "mean_actual_vx": -0.1933,
+        "vel_mae": 0.6933,
+        "distance_x_m": -0.1326,
+        "total_reward": 151.1,
+        "terminated_early": true,
+        "termination_reason": "excessive_pitch",
+        "checkpoint_stage": "intermediate"
+      },
+      "best": {
+        "video_file": "best_policy.mp4",
+        "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\best_policy.mp4",
+        "policy_mode": "trained",
+        "checkpoint": "checkpoints\\_diag_learn\\best_model.pt",
+        "command_velocity": "0.5",
+        "frames_recorded": 64,
+        "steps_completed": 63,
+        "duration_s": 0.63,
+        "mean_actual_vx": -0.192,
+        "vel_mae": 0.692,
+        "distance_x_m": -0.1316,
+        "total_reward": 150.25,
+        "terminated_early": true,
+        "termination_reason": "excessive_pitch",
+        "checkpoint_stage": "best"
+      },
+      "final": {
+        "video_file": "final_policy.mp4",
+        "video_path": "D:\\velocity_commanded_walking_BACKUP\\assessment_results\\experiment_b\\videos\\final_policy.mp4",
+        "policy_mode": "trained",
+        "checkpoint": "checkpoints\\_diag_learn\\final_model.pt",
+        "command_velocity": "0.5",
+        "frames_recorded": 64,
+        "steps_completed": 63,
+        "duration_s": 0.63,
+        "mean_actual_vx": -0.19,
+        "vel_mae": 0.69,
+        "distance_x_m": -0.1303,
+        "total_reward": 150.63,
+        "terminated_early": true,
+        "termination_reason": "excessive_pitch",
+        "checkpoint_stage": "final"
+      }
+    },
+    "plots": [
+      "assessment_results\\experiment_b\\plots\\episode_reward.png",
+      "assessment_results\\experiment_b\\plots\\episode_length.png",
+      "assessment_results\\experiment_b\\plots\\velocity_tracking_error.png",
+      "assessment_results\\experiment_b\\plots\\commanded_vs_actual_velocity.png",
+      "assessment_results\\experiment_b\\plots\\policy_entropy.png",
+      "assessment_results\\experiment_b\\plots\\action_standard_deviation.png",
+      "assessment_results\\experiment_b\\plots\\termination_reasons.png",
+      "assessment_results\\experiment_b\\plots\\cumulative_fall_rate.png",
+      "assessment_results\\experiment_b\\plots\\update_reward.png"
+    ],
+    "errors": [],
+    "reused_diagnostic": true
+  }
+]

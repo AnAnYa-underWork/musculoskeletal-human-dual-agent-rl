@@ -1,0 +1,12 @@
+item,status,detail
+Eight chapters and required section hierarchy,Complete,All eight chapters and named sections in the brief are present.
+Stable walking outcome,Not achieved,No successful walking claim; all 100 common evaluation episodes fell from excessive pitch.
+No velocity-error plots,Verified,"Report includes 19 plots; none have error, MAE, or RMSE axes."
+Model and algorithm,Verified,PPO and the MS-Human-700-Walking XML/model dimensions checked against source/config/checkpoint metadata.
+Experiments and configuration,Verified,"Seed, step budgets and hyperparameter values are copied from saved configs and logs."
+Report sample PDF,Unresolved,The exact named PDF is not available in accessible files; layout follows the hierarchy specified in the prompt.
+Student and sign-off fields,Unresolved,"Student name, registration number, guide, signatures, academic year and contributions remain placeholders."
+Official certificate language,Unresolved,Department-approved certificate page must be inserted; current page is explicitly a placeholder.
+Hardware and package versions,Unresolved,Not recorded in supplied evidence; not invented.
+DOCX layout render,Partial,"DOCX structure checked (8 chapters, 4 tables, 19 images); LibreOffice unavailable. Word rendering/export did not complete."
+PDF layout,Checked,35-page PDF rasterized; no empty pages; representative pages inspected. PDF was generated with ReportLab from shared report content.
