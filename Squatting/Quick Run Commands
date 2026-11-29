@@ -1,0 +1,11 @@
+# 1. Test the pre-trained policy and view quantitative metrics
+python evaluate_squat.py
+
+# 2. Run the Phase 3 Human-Exoskeleton Co-Adaptation experiment
+python run_coadaptation_experiment.py
+
+# 3. Regenerate all 19 evaluation and diagnostic figures
+python generate_phase2_graphs.py
+python generate_all_raw_graphs.py
+python plot_part1_graphs.py
+python generate_graph5_tilt.py
